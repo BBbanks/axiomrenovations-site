@@ -1,5 +1,7 @@
 # Selik Android launcher
 
-The /selik/ route is an installable static shortcut to OpenAI's official ChatGPT Dots page. No API keys, accounts, cookies, analytics or user data are used by the launcher. ChatGPT handles its own sign-in. The shortcut does not set Android's assistant or start a call. In Android Chrome, open the route and choose Add to Home screen. The launch script also supports starting from the manifest URL.
+Open /selik/ in Android Chrome and add it to the home screen. Choose Selik or a configured ChatGPT Project, then use the voice or call control inside ChatGPT. Nothing starts a call automatically. ChatGPT handles its own sign-in.
 
-Validate by opening /selik/, checking both PNGs and the manifest under that route, and launching the installed shortcut in Chrome. Production routing for the Axiom dashboard is unchanged.
+Project links can be entered in the menu or initialized using #setup= followed by a URL-encoded JSON object with aoe and der keys. Only canonical HTTPS ChatGPT Project links are accepted. The fragment is removed after use; links are stored in this browser, not checked into GitHub or sent to a launcher backend. This does not change sharing or permissions. Clear the project fields and save to remove links on this device.
+
+The launcher has no analytics, account system, or data feed. The Axiom dashboard and its routing are unchanged.

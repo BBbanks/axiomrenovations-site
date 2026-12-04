@@ -1,11 +1,21 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101a24"><meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#101a24"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
 <title>Selik</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="stylesheet" href="./style.css"><script src="./launch.js" defer></script>
 </head><body><main>
-<img src="./icon-192.png" width="88" height="88" alt="">
-<h1>Selik</h1><p>Your ChatGPT Dot, one icon away.</p>
-<a class="launch" href="https://chatgpt.com/dots" rel="noreferrer">Open Selik in ChatGPT <span aria-hidden="true">↗</span></a>
+<header><img src="./icon-192.png" width="64" height="64" alt=""><div><h1>Selik</h1><p>Choose where to talk.</p></div></header>
+<nav aria-label="ChatGPT shortcuts">
+<a class="launch primary" href="https://chatgpt.com/dots" rel="noreferrer"><strong>Selik</strong><small>Open Dots, then tap the call button.</small></a>
+<a class="launch" id="aoe-link" hidden rel="noreferrer"><strong>AOE</strong><small>Open the project, then tap Voice.</small></a>
+<a class="launch" id="der-link" hidden rel="noreferrer"><strong>Der Hersteller</strong><small>Open the project, then tap Voice.</small></a>
+</nav>
+<details id="settings"><summary>Project shortcuts</summary>
+<form id="projects">
+<label for="aoe">AOE project link</label><input id="aoe" inputmode="url" type="url" placeholder="https://chatgpt.com/g/…" spellcheck="false" autocomplete="off">
+<label for="der">Der Hersteller project link</label><input id="der" inputmode="url" type="url" placeholder="https://chatgpt.com/g/…" spellcheck="false" autocomplete="off">
+<button type="submit">Save on this device</button>
+</form></details>
+<p id="status" role="status" class="hint"></p>
 <button type="button" id="install" hidden>Add Selik to your home screen</button>
-<p class="hint">On Android, open this page in Chrome and choose <strong>⋮ → Add to Home screen</strong>. This shortcut opens Dots; it doesn’t start a call.</p>
+<p class="hint">In Android Chrome, choose <strong>⋮ → Add to Home screen</strong> or <strong>Install</strong>. Voice does not start automatically. Project links stay in this browser.</p>
 </main></body></html>
