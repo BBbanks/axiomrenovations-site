@@ -65,3 +65,21 @@ test("staging entry refuses events unless enabled and uses atomic expiring store
  assert.equal((await send(handler)).statusCode,200);
  assert.equal(keys.size,1);
 });
+
+test("companion Pro lead response fields survive normalization",async()=>{
+ const e={type:"NegotiationCreatedV4",data:{
+  negotiationID:data.negotiationID,
+  business:{businessID:id},
+  customer:{firstName:"Synthetic"},
+  createdAt:"2026-12-04T20:00:00-05:00",
+  request:{category:{name:"Brick Staining"},location:{city:"Bonita Springs",state:"FL",street:"Synthetic Street"},description:"Synthetic description"},
+ }};
+ const handle=buildReceiver({secret:s,businessID:id,putIfAbsent:async(k,v)=>{
+  assert.equal(v.category,"Brick Staining");assert.equal(v.city,"Bonita Springs");
+  assert.equal(v.state,"FL");assert.equal(v.occurredAt,"2026-12-05T01:00:00.000Z");
+  assert.doesNotMatch(JSON.stringify(v),/Synthetic/);
+  return true;
+ }});
+ assert.equal((await handle(req(e))).status,202);
+ assert.equal((await handle(req({...msg,data:{...msg.data,from:undefined}}))).status,422);
+});
