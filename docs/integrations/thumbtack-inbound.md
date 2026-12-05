@@ -14,6 +14,8 @@ Preview configuration:
 - `AOE_THUMBTACK_BUSINESS_ID`
 - `AOE_THUMBTACK_INBOX_REDIS_URL` and `AOE_THUMBTACK_INBOX_REDIS_TOKEN` (preview inbox only)
 
-Run `node --test test/thumbtack-receiver.test.cjs`. To stop receiving, pause the webhook in Thumbtack, unset the enable flag, and rotate the receiver secret. Do not remove or change other lead settings.
+The staging mail-reference helper accepts the decoded plain-text MIME part of an authenticated provider notice with a verified notification kind. It never opens links. Lead mail uses `/bid/{id}` and `bidPk`; message mail uses `/dispatcher/message` with matching bid aliases and an optional `bid_log_id`. The synthetic replay covers message-first and lead-first. Do not unify the namespaces until a paired provider observation proves the matching ID; do not assume the mail log ID equals the webhook message ID.
+
+Run `node --test test/thumbtack-*.test.cjs`. To stop receiving, pause the webhook in Thumbtack, unset the enable flag, and rotate the receiver secret. Do not remove or change other lead settings.
 
 Provider docs: https://developers.thumbtack.com/docs/pro-integrations/self-serve-webhooks
