@@ -1,0 +1,56 @@
+/* Desktop editorial scale. Keep the stacked layouts unchanged at 1000px and below. */
+@media (min-width: 1001px) {
+  .axiom-wrap.axiom-v2 { max-width: 1300px; padding-inline: clamp(28px, 4vw, 50px); }
+  .axiom-v2 .axiom-topbar { border-radius: 14px; box-shadow: none; }
+  .axiom-v2 .axiom-nav a, .axiom-v2 .axiom-header-cta { font-size: 15px; }
+
+  .axiom-v2 .axiom-v2-hero {
+    grid-template-columns: minmax(0, .98fr) minmax(0, 1.02fr);
+    min-height: 520px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(25, 22, 18, .11);
+  }
+  .axiom-v2 .axiom-v2-hero-copy, .axiom-v2 .axiom-v2-page-hero > div {
+    padding: clamp(34px, 4vw, 58px);
+  }
+  .axiom-v2 .axiom-v2-hero h1 {
+    font-size: clamp(44px, 4.2vw, 60px);
+    line-height: 1.04;
+    letter-spacing: -.04em;
+    max-width: 16ch;
+    text-wrap: balance;
+  }
+  .axiom-v2 .axiom-v2-hero h1 br { display: none; }
+  .axiom-v2 .axiom-v2-hero-media { min-height: 0; }
+  .axiom-v2 .axiom-v2-hero-media img { position: absolute; inset: 0; }
+  .axiom-v2 .axiom-v2-hero p, .axiom-v2 .axiom-v2-page-hero p {
+    font-size: 18px;
+    line-height: 1.62;
+    max-width: 49ch;
+  }
+  .axiom-v2 .axiom-v2-page-hero { min-height: 440px; border-radius: 18px; }
+  .axiom-v2 .axiom-v2-page-hero > img { min-height: 440px; }
+  .axiom-v2 .axiom-v2-page-hero h1, .axiom-v2 .axiom-block h1 {
+    font-size: clamp(36px, 3.6vw, 50px);
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+  .axiom-v2 .axiom-v2-intro h2, .axiom-v2 .axiom-v2-section-head h2,
+  .axiom-v2 .axiom-v2-philosophy h2, .axiom-v2 .axiom-v2-area h2, .axiom-v2 .axiom-v2-cta h2 {
+    font-size: clamp(30px, 2.85vw, 41px);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  .axiom-v2 .axiom-v2-intro { align-items: start; padding-block: 48px; }
+  .axiom-v2 .axiom-v2-intro p, .axiom-v2 .axiom-v2-philosophy-copy p,
+  .axiom-v2 .axiom-v2-area p, .axiom-v2 .axiom-v2-cta p,
+  .axiom-v2 .axiom-project-copy p { font-size: 18px; max-width: 62ch; }
+  .axiom-v2 .axiom-v2-service-grid, .axiom-v2 .axiom-v2-process-grid { gap: 22px; }
+  .axiom-v2 .axiom-v2-service-grid p, .axiom-v2 .axiom-v2-process-grid p,
+  .axiom-v2 .axiom-v2-axioms span, .axiom-v2 .axiom-project-detail span { font-size: 16px; }
+  .axiom-v2 .axiom-v2-process-grid span { margin-bottom: 22px; }
+  .axiom-v2 .axiom-v2-work, .axiom-v2 .axiom-v2-services, .axiom-v2 .axiom-v2-process,
+  .axiom-v2 .axiom-v2-area, .axiom-v2 .axiom-v2-intro,
+  .axiom-v2 .axiom-v2-philosophy, .axiom-v2 .axiom-v2-cta,
+  .axiom-v2 .axiom-v2-project, .axiom-v2 .axiom-project-card { border-radius: 18px; }
+}
