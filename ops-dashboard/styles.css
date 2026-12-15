@@ -24,3 +24,22 @@
 .card.card-follow-up{border:1px solid #d4a017!important;box-shadow:inset 0 0 0 1px rgba(212,160,23,.24)}
 .card.card-follow-up:hover{border-color:#b58b0a!important}
 .follow-up-flag{align-self:flex-start;margin-top:9px;padding:6px 9px;border-radius:8px;background:#fff8db;color:#855e00;border:1px solid #edd47c;font-size:12px;font-weight:700}
+
+/* Responsive width containment; long operational records must never clip card edges. */
+.shell,.board-section,.cards,.card,.card-head>div,.card-foot>span,
+.detail-head>div,.detail-grid>div,.lead-reactivation>strong{min-width:0}
+.summary{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{width:100%;max-width:100%;overflow-wrap:anywhere}
+.card-head .badge{flex:0 0 auto;align-self:flex-start}
+.card-foot{flex-wrap:wrap}
+.source-badge,.response-flag,.follow-up-flag,.schedule-preview{max-width:100%;overflow-wrap:anywhere}
+.detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.detail-head>div{overflow-wrap:anywhere}
+@media(max-width:760px){
+  .summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .controls,.cards,.detail-grid,.lead-sources{grid-template-columns:minmax(0,1fr)}
+  .topbar>div{min-width:0;overflow-wrap:anywhere}
+  .contact-preview{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+  .board-section .cards{padding-left:10px;padding-right:10px}
+  .card{padding:14px}
+}
