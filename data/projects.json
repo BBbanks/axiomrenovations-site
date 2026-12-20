@@ -1,5 +1,51 @@
 [
   {
+    "id": "flooring-installation",
+    "label": "Flooring Installation",
+    "title": "Tile and Wood Flooring Installations",
+    "location": "Southwest Florida",
+    "description": "Examples of tile and wood flooring installed by Axiom Renovations, from room-by-room tile installations to wood flooring integrated with interior finish work.",
+    "scope": "Flooring installation, layout, transitions, and coordination with trim and adjoining finishes.",
+    "result": "Finished floors that complement the room and connect cleanly with surrounding details.",
+    "images": [
+      {
+        "src": "img/projects/fort-myers-rectangular-tile-flooring-room-overview-finished.webp",
+        "alt": "Completed rectangular tile flooring in Fort Myers",
+        "caption": "Completed rectangular tile flooring in Fort Myers"
+      },
+      {
+        "src": "img/projects/fort-myers-rectangular-tile-flooring-doorway-view-finished.webp",
+        "alt": "Finished tile flooring viewed from doorway",
+        "caption": "Finished tile flooring viewed from doorway"
+      },
+      {
+        "src": "img/projects/fort-myers-rectangular-tile-flooring-reverse-doorway-view-finished.webp",
+        "alt": "Finished tile flooring from another angle",
+        "caption": "Finished tile flooring from another angle"
+      },
+      {
+        "src": "img/projects/fort-myers-rectangular-tile-flooring-tile-leveling-progress.webp",
+        "alt": "Tile flooring installation with leveling system",
+        "caption": "Tile flooring installation with leveling system"
+      },
+      {
+        "src": "img/projects/southwest-florida-living-room-wainscoting-detail.jpg",
+        "alt": "Completed wood flooring and living room wainscoting",
+        "caption": "Completed wood flooring and living room wainscoting"
+      },
+      {
+        "src": "img/projects/southwest-florida-wainscoting-living-room-finished.jpg",
+        "alt": "Finished living room with wood flooring and wainscoting",
+        "caption": "Finished living room with wood flooring and wainscoting"
+      },
+      {
+        "src": "img/kristenfloorsfinished.jpg",
+        "alt": "Completed hardwood flooring in Bonita Springs",
+        "caption": "Completed hardwood flooring in Bonita Springs"
+      }
+    ]
+  },
+  {
     "id": "kristen-bar",
     "label": "Interior Design & Remodel",
     "title": "Bonita Springs Bar Installation",
